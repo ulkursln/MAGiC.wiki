@@ -48,7 +48,7 @@ MAGiC is written as a desktop application in C# programming language. As shown i
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/homeScreen.png" width="380" height="230"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/homeScreen.png" width="649" height="400"/>
 <br/>
 Figure-4: The main panel of MAGiC
 </p>
@@ -57,7 +57,7 @@ There exists easily accessible help page specific to each function describing th
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/walkthroughPage.png" width="380" height="230"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/walkthroughPage.png" width="750" height="406"/>
 <br/>
 Figure-5: Walkthorugh Page including buttons for navigating to Walkthrough-tree and to related function-form.
 </p>
