@@ -10,8 +10,8 @@ In face tracking, a face in a video-frame is automatically detected first and th
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/faceTracking.png" width="350" height="265"/>
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/landmarks.png" width="350" height="265"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/faceTracking.png" width="300" height="215"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/landmarks.png" width="300" height="215"/>
 <br/>
 Figure-1: On the left side, a video frame that is overlaid with detected facial landmarks is given. A total of 68 landmark positions on a face is presented on the right side.
 </p>
