@@ -16,6 +16,8 @@ In face tracking, a face in a video-frame is automatically detected first and th
 Figure-1: On the left side, a video frame that is overlaid with detected facial landmarks is given. A total of 68 landmark positions on a face is presented on the right side.
 </p>
 
+***
+
 ## Speech Segmentation Framework
 
 Speech segmentation is a separation of the audio recordings into units of homogeneous parts such as speech, silence, and laugh. CMUSphinx is integrated with LIUM , an open source toolkit for speaker segmentation and diarization. We used CMUSphinx Speech Recognition System to perform speech analysis. Figure-2 shows the workflow of speaker diarization.
@@ -57,7 +59,7 @@ There exists easily accessible help page specific to each function describing th
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/walkthroughPage.png" width="750" height="406"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/walkthroughPage.png" width="750" height="257"/>
 <br/>
 Figure-5: Walkthorugh Page including buttons for navigating to Walkthrough-tree and to related function-form.
 </p>
