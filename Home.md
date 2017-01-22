@@ -64,12 +64,14 @@ There exists easily accessible help page specific to each function describing th
 Figure-5: Walkthorugh Page including buttons for navigating to Walkthrough-tree and to related function-form.
 </p>
 
-Moreover, tooltips are created for almost all field in interfaces to enhance usability. Before running a function, data validation is performed in order to ensure correctness and consistency of the data. If validation fails, user-friendly error messages are displayed near to non-validated fields. Similarly, success status is displayed to inform a user (see Figure-6). 
+Moreover, tooltips are created for almost all field in interfaces to enhance usability. Before running a function, data validation is performed in order to ensure correctness and consistency of the data. If validation fails, user-friendly error messages are displayed near to non-validated fields. Similarly, success status is displayed to inform a user (see Figure-6 and Figure-7). 
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/tooltip.png" width="380" height="150"/>
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/walkthroughPage.png" width="450" height="150"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/tooltip.png" width="750" height="290"/>
 <br/>
-Figure-6: Left-image displays tooltip on mouse cursor and right one shows error message when validation fail.
+Figure-6: A tooltip is diplayed when the mouse hovers over a field.
+<br/><br/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/walkthroughPage.png" width="750" height="260"/>
+Figure-6: Red exclamation is displayed, if validation fails. Error message is iplayed when the mouse hovers over a exclamation.
 </p>
