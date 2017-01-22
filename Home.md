@@ -73,5 +73,5 @@ Moreover, tooltips are created for almost all field in interfaces to enhance usa
 Figure-6: A tooltip is diplayed when the mouse hovers over a field.
 <br/><br/>
 <img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/errorProvider.png" width="750" height="260"/>
-Figure-6: Red exclamation is displayed, if validation fails. Error message is diplayed when the mouse hovers over a exclamation.
+Figure-7: A red exclamation located next to the field is displayed, if validation fails. Error message is presented when the mouse hovers over a exclamation.
 </p>
