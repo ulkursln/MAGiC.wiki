@@ -3,31 +3,29 @@
 If the detection-ratio is not sufficient enough to meet the experiment-dependent considerations, user can either re-track with trained detector or label AOIs manually. 
 Accordion panels are arranged in accordance with the procedure sequence as follows:
   
- **Face Tracking**
-     * Face Tracking with default detector
-        _to track face in the selected video with the default face detector (employed from the dlib toolkit)_
-    *  Face tracking with trained detector
-        * Export Images
-          _to export frames of the given video file_
-        * Training
-          _to train face detector by specifying face area in a pre-selected group of frames_
-        * Tracking
-          _to track face in the selected video with the trained face detector_
-
- **AOI Analysis**
-      * Pre-process Gaze Data
-         _to fill missing data in the eye tracker generated raw-data file_
-      * Face as AOI
-         _to define the boundary of face and then to test whether the raw gaze-data is within the face(see Figure-1)_
-
- **Review Outcomes**
-    + Visualize Tracking
+1. **Face Tracking** 
+   - **Face Tracking with default detector** 
+         <br\>_to track face with the default face detector that is employed from the dlib toolkit_ 
+   - **Face tracking with trained detector** 
+     * **Export Images** 
+          <br\>_to export frames of the given video file_
+     * **Training** 
+          <br\>_to train face detector by specifying face area in a pre-selected group of frames_
+     * **Tracking** 
+          <br\>_to track face in the selected video with the trained face detector_<br\>
+2. **AOI Analysis**
+   - **Pre-process Gaze Data**
+         <br\>_to fill missing data in the eye tracker generated raw-data file_
+   - **Face as AOI**<br\>
+         _to define the boundary of face and then to test whether the raw gaze-data is within the face(see Figure-1)_<br\>
+3. **Review Outcomes**
+    - **Visualize Tracking**<br\>
          _to watch the video file overlaid by facial landmarks, AOI-label and gaze point location_
-    + Find AOIs Detection Ratio
+    - **Find AOIs Detection Ratio**<br\>
          _to deliver the number and percentage of labelled frames_
-    + Label AOIs Manually
+    - **Label AOIs Manually**<br\>
          _to label AOIs manually by using numpad (see Figure-2)_
-    + Re-analyze AOIs 
+    - **Re-analyze AOIs**<br\> 
          _to merge automatically extracted and manually labelled AOIs_
  
      
@@ -40,7 +38,7 @@ Figure-1: MAGiC automatically annotates each image-frame to identify whether a p
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/numpad.png" width="400" height="300"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/numpad.png"/>
 <br/>
 Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, pressing the button 5 will assign “e” and pressing enter button will skip the current frame without annotating. Moreover, UI allows to navigate between previous frames by clicking left-arrow key.
 </p>
