@@ -1,14 +1,48 @@
-# Face Tracking Framework
+## What is does?
 
-In face tracking, a face in a video-frame is automatically detected first and then it is tracked throughout the stream. In the present study, we employ a face tracking toolkit called OpenFace. It is an open source tool proposed for analyzing  facial behaviors. The OpenFace toolkit detects a total of 68 facial landmarks (see below Figure). Determining the face boundaries based on facial landmarks instead of a rectangle with specific dimensions enables more precise calculations.
+If the detection-ratio is not sufficient enough to meet the experiment-dependent considerations, user can either re-track with trained detector or label AOIs manually. 
+Accordion panels are arranged in accordance with the procedure sequence as follows:
+  
+ **Face Tracking**
+    + Face Tracking with default detector
+        _to track face in the selected video with the default face detector (employed from the dlib toolkit)_
+    + Face tracking with trained detector
+       -Export Images
+          _to export frames of the given video file_
+       -Training
+          _to train face detector by specifying face area in a pre-selected group of frames_
+       -Tracking
+          _to track face in the selected video with the trained face detector_
+
+ **AOI Analysis**
+    + Pre-process Gaze Data
+         _to fill missing data in the eye tracker generated raw-data file_
+    + Face as AOI
+         _to define the boundary of face and then to test whether the raw gaze-data is within the face(see Figure-1)_
+
+ **Review Outcomes**
+    + Visualize Tracking
+         _to watch the video file overlaid by facial landmarks, AOI-label and gaze point location_
+    + Find AOIs Detection Ratio
+         _to deliver the number and percentage of labelled frames_
+    + Label AOIs Manually
+         _to label AOIs manually by using numpad (see Figure-2)_
+    + Re-analyze AOIs 
+         _to merge automatically extracted and manually labelled AOIs_
+ 
+     
+<br/>
+<p align="center">
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/AOI.png" width="400" height="300"/>
+<br/>
+Figure-1: MAGiC automatically annotates each image-frame to identify whether a participant was looking at the interlocutor’s face (viz. in), or he/she was looking away the interlocutor’s face (viz. out). Moreover, the relative positions of gaze data to the face location is stored. If the gaze data was inside the detected face, ‘e’ character is assigned as an AOI-label. The face region is divided into 3 areas: namely mouth, nose and eyes. Then, which of these three areas corresponds to the gaze data is evaluated.  When the gaze location is outside the face boundary, 1 of 8 character values, namely, ‘a’ ‘b’ ‘c’ ‘d’ ‘f’ ‘g ‘h’ ‘i’, is assigned.
+</p>
 
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/faceTracking.png" width="400" height="300"/>
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/landmarks.png" width="400" height="300"/>
-
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/numpad.png" width="400" height="300"/>
 <br/>
-On the left side, a video frame that is overlaid with detected facial landmarks is given. A total of 68 landmark positions on a face is presented on the right side.
+Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, pressing the button 5 will assign “e” and pressing enter button will skip the current frame without annotating. Moreover, UI allows to navigate between previous frames by clicking left-arrow key.
 </p>
 
 ***
