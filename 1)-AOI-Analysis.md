@@ -1,6 +1,8 @@
 ## What is does?
+MAGiC automatically annotates gaze data of each image-frame in a scene video to identify whether a participant was looking at the interlocutor’s face (viz. in), or he/she was looking away the interlocutor’s face (viz. out).MAGiC offers interfaces and options to monitor and/or to measure the success ratio of outcomes. 
+If the success-ratio is not sufficient enough to meet the experiment-dependent considerations, user can either re-track with trained detector or label AOIs manually. 
 
-If the detection-ratio is not sufficient enough to meet the experiment-dependent considerations, user can either re-track with trained detector or label AOIs manually. 
+Each function produces the output files that might be needed for the next step. In this way, the user does not have to perform all the functions in a single session. Also, uaer will have the opportunity to examine the outputs generated in each step and accordingly to make further analysis. Such approach also increases the usage diversity. 
 Accordion panels are arranged in accordance with the procedure sequence as follows:
   
 1. **Face Tracking** 
@@ -28,8 +30,7 @@ Accordion panels are arranged in accordance with the procedure sequence as follo
     - **Re-analyze AOIs**<br\> 
          _to merge automatically extracted and manually labelled AOIs_
  
-     
-<br/>
+ <br/>
 <p align="center">
 <img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/AOI.png" width="400" height="300"/>
 <br/>
@@ -45,7 +46,7 @@ Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, 
 
 ***
 
-Face
+What are the inputs?
 
 
 ***
