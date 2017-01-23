@@ -1,8 +1,17 @@
 ## What is does?
-MAGiC automatically annotates gaze data of each image-frame in a scene video to identify whether a participant was looking at the interlocutor’s face (viz. in), or he/she was looking away the interlocutor’s face (viz. out).MAGiC offers interfaces and options to monitor and/or to measure the success ratio of outcomes. 
+
+MAGiC automatically annotates gaze data of each image-frame in a scene video to identify whether a participant was looking at the interlocutor’s face (viz. in), or he/she was looking away the interlocutor’s face (viz. out).MAGiC offers interfaces and options to monitor and/or to measure the success ratio of outcomes(see Figure-1). 
 If the success-ratio is not sufficient enough to meet the experiment-dependent considerations, user can either re-track with trained detector or label AOIs manually. 
 
-Each function produces the output files that might be needed for the next step. In this way, the user does not have to perform all the functions in a single session. Also, uaer will have the opportunity to examine the outputs generated in each step and accordingly to make further analysis. Such approach also increases the usage diversity. 
+<p align="center">
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/AOI.png" width="400" height="300"/>
+<br/>
+Figure-1: MAGiC automatically annotates each image-frame to identify whether a participant was looking at the interlocutor’s face (viz. in), or he/she was looking away the interlocutor’s face (viz. out). Moreover, the relative positions of gaze data to the face location is stored. If the gaze data was inside the detected face, ‘e’ character is assigned as an AOI-label. The face region is divided into 3 areas: namely mouth, nose and eyes. Then, which of these three areas corresponds to the gaze data is evaluated.  When the gaze location is outside the face boundary, 1 of 8 character values, namely, ‘a’ ‘b’ ‘c’ ‘d’ ‘f’ ‘g ‘h’ ‘i’, is assigned.
+</p>
+
+## Functionality
+(Please see the Walkthrough pages in an application to provide brief description of a function and step-by-step guidance on how to conduct analysis.)
+Each function produces the output files that might be needed for the next step. In this way, the user does not have to perform all the functions in a single session. Also, user will have the opportunity to examine the outputs generated in each step and accordingly to make further analysis. Such approach also increases the usage diversity. 
 Accordion panels are arranged in accordance with the procedure sequence as follows:
   
 1. **Face Tracking** 
@@ -30,13 +39,6 @@ Accordion panels are arranged in accordance with the procedure sequence as follo
     - **Re-analyze AOIs**<br\> 
          _to merge automatically extracted and manually labelled AOIs_
  
- <br/>
-<p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/AOI.png" width="400" height="300"/>
-<br/>
-Figure-1: MAGiC automatically annotates each image-frame to identify whether a participant was looking at the interlocutor’s face (viz. in), or he/she was looking away the interlocutor’s face (viz. out). Moreover, the relative positions of gaze data to the face location is stored. If the gaze data was inside the detected face, ‘e’ character is assigned as an AOI-label. The face region is divided into 3 areas: namely mouth, nose and eyes. Then, which of these three areas corresponds to the gaze data is evaluated.  When the gaze location is outside the face boundary, 1 of 8 character values, namely, ‘a’ ‘b’ ‘c’ ‘d’ ‘f’ ‘g ‘h’ ‘i’, is assigned.
-</p>
-
 <br/>
 <p align="center">
 <img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/numpad.png"/>
@@ -46,7 +48,12 @@ Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, 
 
 ***
 
-What are the inputs?
+## What are the inputs?
+
+In social communication research, when eye movements of single participant or two participants are recorded, a frame-by-frame raw gaze data could be exported with the data export tools provided by eye-trackers.
 
 
 ***
+## What are the outputs?
+
+Each function produces the output files that might be needed for the next step.
