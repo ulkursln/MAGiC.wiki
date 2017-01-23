@@ -26,11 +26,22 @@ Accordion panels are arranged in accordance with the procedure sequence as follo
 
 ## What are the inputs?
 
+Since each function produces the output files that would be needed for the next step, outputs of the previous function would be an input for the next function. Those files will be given under the "What are the outputs" section.
 
+[Video file](https://drive.google.com/open?id=0B-DfZx3YFEzgYXhFTVhsM0ltNUE)
 
 
 ***
 
 ## What are the outputs?
 
-Each function produces the output files that might be needed for the next step. 
+Each function produces the output files that might be needed for the next step. Please click following items to access the sample files.
+
+[Audio](https://drive.google.com/open?id=0B-DfZx3YFEzgYmh3RjZaYTdEZ1k)<br\>
+[Segments](https://drive.google.com/open?id=0B-DfZx3YFEzgeE1KaTQ3QURqWVk)<br\>
+[Segments-interval](https://drive.google.com/open?id=0B-DfZx3YFEzgaU5yUGMwZWo0MkU)<br\>
+[Experiment-interval](https://drive.google.com/open?id=0B-DfZx3YFEzgcllGMmJrejVLdTQ)<br\>
+[Re-Segmented-interval](https://drive.google.com/open?id=0B-DfZx3YFEzgRmNFTnpTYmx3NTA)<br\>
+[Segments generated after re-segmentation](https://drive.google.com/open?id=0B-DfZx3YFEzgdHNfQ21KZ1dVWmM)<br\>
+[Speech-Acts](https://drive.google.com/open?id=0B-DfZx3YFEzgVmlGU0RiWnJmU1k)<br\>
+[Speech Annotation](https://drive.google.com/open?id=0B-DfZx3YFEzgd3ZmajNRM1dxekk)<br\>
