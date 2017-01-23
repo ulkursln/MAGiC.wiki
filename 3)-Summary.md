@@ -11,7 +11,7 @@ When user completed to perform AOI analysis, s/he will end up with a file includ
 
 ## What are the inputs?
 
-In order to run summary function, the other two analyzes, speech and AOI, have to be run before.
+In order to run summary function, the other two analysis, speech and AOI, have to be run before.
 
 [Speech Annotation](https://drive.google.com/open?id=0B-DfZx3YFEzgd3ZmajNRM1dxekk)<br\>
 [AOIs File](https://drive.google.com/open?id=0B-DfZx3YFEzgNlFrMjJmcURJX0E)
