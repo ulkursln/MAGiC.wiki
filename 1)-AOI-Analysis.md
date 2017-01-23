@@ -54,8 +54,8 @@ Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, 
 ## What are the input files?
 Since each function produces the output files that would be needed for the next step, outputs of the previous function would be an input for the next function. Those files will be given under the "What are the outputs" section.
 
-**Video file**(https://drive.google.com/open?id=0B-DfZx3YFEzgYXhFTVhsM0ltNUE)<br/>
-**Raw gaze-data file**(https://drive.google.com/open?id=0B-DfZx3YFEzgU2RoU1BuYmN3UzQ)
+[Video file](https://drive.google.com/open?id=0B-DfZx3YFEzgYXhFTVhsM0ltNUE)<br/>
+[Raw gaze-data file](https://drive.google.com/open?id=0B-DfZx3YFEzgU2RoU1BuYmN3UzQ)
      In social communication research, when eye movements of single participant or two participants are recorded, a frame-by-frame raw gaze data could be exported with the data export tools provided by eye-trackers.
 
 
@@ -64,19 +64,18 @@ Since each function produces the output files that would be needed for the next 
 
 ## What are the output files?
 
-Each function produces the output files that might be needed for the next step. Please click following items to access the sample files.
-
-**2d landmarks**(https://drive.google.com/open?id=0B-DfZx3YFEzgYnM0MEFKZDhwQ3c) <br\>
-**3d landmarks**(https://drive.google.com/open?id=0B-DfZx3YFEzgS3ZCbzlGbmRXek0) <br\>
-**Estimated Pose**(https://drive.google.com/open?id=0B-DfZx3YFEzgTGhUMExfZmZDR1U) <br\>
-**Action Units**(https://drive.google.com/open?id=0B-DfZx3YFEzgVHlMRkkwV0VOWXM) <br\>
-**Image Resolution**(https://drive.google.com/open?id=0B-DfZx3YFEzgWG03cTh0VlBUcVE) <br\>
-**Exported Frames**(https://drive.google.com/open?id=0B-DfZx3YFEzgUUx4QmlTc09mZXc) <br\>
-**Training xml**(https://drive.google.com/open?id=0B-DfZx3YFEzgamd2WF9lNjZjaFk) <br\>
-**Test xml**(https://drive.google.com/open?id=0B-DfZx3YFEzgcjFjeFM3TVFrVEk) <br\>
-**Face Detector**(https://drive.google.com/open?id=0B-DfZx3YFEzgcDJVVUdfR0VBQ1k) <br\>
-**Filled Raw Gaze Data**(https://drive.google.com/open?id=0B-DfZx3YFEzgdEtkUDNWTFhIbFU) <br\>
-**AOIs File**(https://drive.google.com/open?id=0B-DfZx3YFEzgU0F2dHpuWlpWeVk) <br\>
-**Manually Labelled AOI File**(https://drive.google.com/open?id=0B-DfZx3YFEzgbXFZSEhOcHpJdWM) <br\>
-**Re-analyzed AOIs File**(https://drive.google.com/open?id=0B-DfZx3YFEzgNlFrMjJmcURJX0E) <br\>
+Each function produces the output files that might be needed for the next step. Please click following items to access the sample files.<br\>
+[2d landmarks](https://drive.google.com/open?id=0B-DfZx3YFEzgYnM0MEFKZDhwQ3c)
+[3d landmarks](https://drive.google.com/open?id=0B-DfZx3YFEzgS3ZCbzlGbmRXek0) <br\>
+[Estimated Pose](https://drive.google.com/open?id=0B-DfZx3YFEzgTGhUMExfZmZDR1U) <br\>
+[Action Units](https://drive.google.com/open?id=0B-DfZx3YFEzgVHlMRkkwV0VOWXM) <br\>
+[Image Resolution](https://drive.google.com/open?id=0B-DfZx3YFEzgWG03cTh0VlBUcVE) <br\>
+[Exported Frames](https://drive.google.com/open?id=0B-DfZx3YFEzgUUx4QmlTc09mZXc) <br\>
+[Training xml](https://drive.google.com/open?id=0B-DfZx3YFEzgamd2WF9lNjZjaFk) <br\>
+[Test xml](https://drive.google.com/open?id=0B-DfZx3YFEzgcjFjeFM3TVFrVEk) <br\>
+[Face Detector](https://drive.google.com/open?id=0B-DfZx3YFEzgcDJVVUdfR0VBQ1k) <br\>
+[Filled Raw Gaze Data](https://drive.google.com/open?id=0B-DfZx3YFEzgdEtkUDNWTFhIbFU) <br\>
+[AOIs File](https://drive.google.com/open?id=0B-DfZx3YFEzgU0F2dHpuWlpWeVk) <br\>
+[Manually Labelled AOI File](https://drive.google.com/open?id=0B-DfZx3YFEzgbXFZSEhOcHpJdWM) <br\>
+[Re-analyzed AOIs File](https://drive.google.com/open?id=0B-DfZx3YFEzgNlFrMjJmcURJX0E) <br\>
 
