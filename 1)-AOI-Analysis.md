@@ -4,20 +4,20 @@ If the detection-ratio is not sufficient enough to meet the experiment-dependent
 Accordion panels are arranged in accordance with the procedure sequence as follows:
   
  **Face Tracking**
-    + Face Tracking with default detector
+     * Face Tracking with default detector
         _to track face in the selected video with the default face detector (employed from the dlib toolkit)_
-    + Face tracking with trained detector
-       -Export Images
+    *  Face tracking with trained detector
+        * Export Images
           _to export frames of the given video file_
-       -Training
+        * Training
           _to train face detector by specifying face area in a pre-selected group of frames_
-       -Tracking
+        * Tracking
           _to track face in the selected video with the trained face detector_
 
  **AOI Analysis**
-    + Pre-process Gaze Data
+      * Pre-process Gaze Data
          _to fill missing data in the eye tracker generated raw-data file_
-    + Face as AOI
+      * Face as AOI
          _to define the boundary of face and then to test whether the raw gaze-data is within the face(see Figure-1)_
 
  **Review Outcomes**
