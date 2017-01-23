@@ -55,7 +55,7 @@ Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, 
 Since each function produces the output files that would be needed for the next step, outputs of the previous function would be an input for the next function. Those files will be given under the "What are the outputs" section.
 
 [Video file](https://drive.google.com/open?id=0B-DfZx3YFEzgYXhFTVhsM0ltNUE)<br/>
-[Raw gaze-data file](https://drive.google.com/open?id=0B-DfZx3YFEzgU2RoU1BuYmN3UzQ)
+[Raw gaze-data file](https://drive.google.com/open?id=0B-DfZx3YFEzgU2RoU1BuYmN3UzQ):
      In social communication research, when eye movements of single participant or two participants are recorded, a frame-by-frame raw gaze data could be exported with the data export tools provided by eye-trackers.
 
 
