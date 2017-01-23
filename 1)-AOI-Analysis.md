@@ -44,7 +44,7 @@ Accordion panels are arranged in accordance with the procedure sequence as follo
  
 <br/>
 <p align="center">
-<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/numpad.png"/>
+<img src="https://raw.github.com/ulkursln/MAGiC/master/MAGiC/images/numpad.png" width="230" height="275"/>
 <br/>
 Figure-2: AOIs of frames can be labelled by using numeric keypad. For instance, pressing the button 5 will assign “e” and pressing enter button will skip the current frame without annotating. Moreover, UI allows to navigate between previous frames by clicking left-arrow key.
 </p>
