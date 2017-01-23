@@ -9,7 +9,7 @@ to work with the binaries, you need to:
 * install .net framework 4.6 (It will be automatically installed, if not already installed)
 * install the 64-bit Visual C++ redistributable package, (it can be found under zip files).
 * install JAVA SE JDK 5 or better (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
-  * define JAVA_HOME:<br\>
+  * define JAVA_HOME:
      1. Right click on the "My Computer" icon
      2. On the menu, click on "Properties"
      3. Click the "Advanced" tab
@@ -28,7 +28,7 @@ to work with the binaries, you need to:
 ## For developers
 (Code was tested on Windows 7/8/10)
 
-* install VS2015 or better
+* install VS2015 
 * install the 64-bit Visual C++ redistributable package, (it can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145)).
 * install JAVA SE JDK 5 or better (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
   * define JAVA_HOME:<br\>
