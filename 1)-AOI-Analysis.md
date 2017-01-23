@@ -64,8 +64,9 @@ Since each function produces the output files that would be needed for the next 
 
 ## What are the output files?
 
-Each function produces the output files that might be needed for the next step. Please click following items to access the sample files.<br\>
-[2d landmarks](https://drive.google.com/open?id=0B-DfZx3YFEzgYnM0MEFKZDhwQ3c)
+Each function produces the output files that might be needed for the next step. Please click following items to access the sample files.
+
+[2d landmarks](https://drive.google.com/open?id=0B-DfZx3YFEzgYnM0MEFKZDhwQ3c)<br\>
 [3d landmarks](https://drive.google.com/open?id=0B-DfZx3YFEzgS3ZCbzlGbmRXek0) <br\>
 [Estimated Pose](https://drive.google.com/open?id=0B-DfZx3YFEzgTGhUMExfZmZDR1U) <br\>
 [Action Units](https://drive.google.com/open?id=0B-DfZx3YFEzgVHlMRkkwV0VOWXM) <br\>
