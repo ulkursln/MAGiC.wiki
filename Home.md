@@ -6,7 +6,7 @@ MAGiC focuses on a relatively well-developed subdomain of object recognition: Fa
 
 ## Face Tracking Framework
 
-In face tracking, a face in a video-frame is automatically detected first and then it is tracked throughout the stream. In the present study, we employ a face tracking toolkit called OpenFace. It is an open source tool proposed for analyzing  facial behaviors. The OpenFace toolkit detects a total of 68 facial landmarks (see Figure-1). Determining the face boundaries based on facial landmarks instead of a rectangle with specific dimensions enables more precise calculations.
+In face tracking, a face in a video-frame is automatically detected first and then it is tracked throughout the stream. In the present study, we extend a face tracking toolkit called [OpenFace](https://github.com/ulkursln/OpenFace). It is an open source tool proposed for analyzing  facial behaviors. The OpenFace toolkit detects a total of 68 facial landmarks (see Figure-1). Determining the face boundaries based on facial landmarks instead of a rectangle with specific dimensions enables more precise calculations.
 
 <br/>
 <p align="center">
@@ -20,7 +20,7 @@ Figure-1: On the left side, a video frame that is overlaid with detected facial 
 
 ## Speech Segmentation Framework
 
-Speech segmentation is a separation of the audio recordings into units of homogeneous parts such as speech, silence, and laugh. CMUSphinx is integrated with LIUM , an open source toolkit for speaker segmentation and diarization. We used CMUSphinx Speech Recognition System to perform speech analysis. Figure-2 shows the workflow of speaker diarization.
+Speech segmentation is a separation of the audio recordings into units of homogeneous parts such as speech, silence, and laugh. CMUSphinx is integrated with LIUM , an open source toolkit for speaker segmentation and diarization. We extend [CMUSphinx Speech Recognition System](https://github.com/ulkursln/sphinx4) to perform speech analysis. Figure-2 shows the workflow of speaker diarization.
 
 <br/>
 <p align="center">
