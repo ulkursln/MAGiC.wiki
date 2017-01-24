@@ -1,29 +1,11 @@
 ## For end-users
 
-Windows binaries can be found here:
-
-32-bit https://github.com/TadasBaltrusaitis/OpenFace/releases/download/OpenFace_v0.2.3/OpenFace_0.2.3_win_x86.zip
-64-bit https://github.com/TadasBaltrusaitis/OpenFace/releases/download/OpenFace_v0.2.3/OpenFace_0.2.3_win_x64.zip
-
-to work with the binaries, you need to: 
+Installation steps are as follows: 
 * install .net framework 4.6 (It will be automatically installed, if not already installed)
-* install the 64-bit Visual C++ redistributable package, (it can be found under zip files).
-* install JAVA SE JDK 5 or better (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
-  * define JAVA_HOME:
-     1. Right click on the "My Computer" icon
-     2. On the menu, click on "Properties"
-     3. Click the "Advanced" tab
-     4. Select "Environment Variables"
-     5. Click "New" on the "User variables for ...." box
-     6. On "Variable Name", type "JAVA_HOME"
-     7. On "Variable Value", type "c:\Program Files\Java\jdk1.5.0_04"
+* install the 64-bit Visual C++ redistributable package, (it can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145)).
+* install JAVA SE JDK/JRE 5 or better (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
+* download and install [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
 
-**If you encounter any problems:**
-* It takes a long time to install .Net Framework.  However, if the installation hangs, make sure that there is no pending critical windows updates, and if there exists a firewall in your system, ensure that it does not block installation.
-* Check whether the system satisfies the requirements of [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-Installation)
-* Check whether the system satisfies the requirements of [Sphinx4](https://drive.google.com/open?id=0B-DfZx3YFEzgVmo2Ty1vWG1CQUU)
-
-**Note:** x64 version run faster, however to run 64 bit application, system should support more than 4G Ram.
 
 ## For developers
 (Code was tested on Windows 7/8/10)
@@ -31,7 +13,16 @@ to work with the binaries, you need to:
 * install VS2015 
 * install the 64-bit Visual C++ redistributable package, (it can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145)).
 * install JAVA SE JDK 5 or better (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
-  * define JAVA_HOME:<br\>
+* download source code from [here](https://github.com/ulkursln/MAGiC)
+* copy dependent OpenFace libraries under the aoi_analysis/OpenFaceFiles folder and change their _Copy to Output Directory_ property to "Copy always". Libraries  can be obtained directly form [here](https://drive.google.com/open?id=0B-DfZx3YFEzgNDZGRW1SS3dUamM) or you can download [source code of the modified OpenFace](https://github.com/ulkursln/OpenFace) and build it.
+* copy dependent Sphinx4.jar under the speech_analysis/Sphinx4Files folder and change their _Copy to Output Directory_ property to "Copy always". Libraries  can be obtained directly form [here](https://drive.google.com/open?id=0B-DfZx3YFEzgd1RGcjd1MnBIRGM) or you can download [source code of the modified sphinx4](https://github.com/ulkursln/sphinx4) and build it.
+* compile the MAGiC code
+
+## Troubleshooting
+* It takes a long time to install .Net Framework.  However, if the installation hangs, make sure that there is no pending critical windows updates, and if there exists a firewall in your system, ensure that it does not block installation.
+* Check whether the system satisfies the requirements of [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-Installation)
+* Check whether the system satisfies the requirements of [Sphinx4](https://drive.google.com/open?id=0B-DfZx3YFEzgVmo2Ty1vWG1CQUU)
+ * check whether JAVA_HOME is defined:<br\>
      1. Right click on the "My Computer" icon
      2. On the menu, click on "Properties"
      3. Click the "Advanced" tab
@@ -39,8 +30,7 @@ to work with the binaries, you need to:
      5. Click "New" on the "User variables for ...." box
      6. On "Variable Name", type "JAVA_HOME"
      7. On "Variable Value", type "c:\Program Files\Java\jdk1.5.0_04"
-* download source code from [here](https://github.com/ulkursln/MAGiC)
-* download dependent files (lib) form [here](https://drive.google.com/open?id=0B-DfZx3YFEzgNDZGRW1SS3dUamM),copy them under aoi_analysis/OpenFaceFiles folder and change their _Copy to Output Directory_ property to "Copy always"
-* download dependent file (jar) form [here](https://drive.google.com/open?id=0B-DfZx3YFEzgNVdyOWhjZHVtQU0),copy it under speech_analysis/Sphinx4Files folder and change its _Copy to Output Directory_ property to "Copy always"
-* compile the code
+
+**Note:** x64 version run faster, however to run 64 bit application, system should support more than 4G Ram.
+
 
