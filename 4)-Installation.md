@@ -1,5 +1,6 @@
 ## For end-users
 
+(The operating system must be Windows 7 or higher!!)
 Installation steps are as follows: 
 * install .net framework 4.6 (that can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48130))
 * install the 64-bit Visual C++ redistributable package, (it can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145)).
