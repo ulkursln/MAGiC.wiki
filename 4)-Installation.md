@@ -5,7 +5,7 @@ Installation steps are as follows:
 * install the 64-bit Visual C++ redistributable package, (it can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48145)).
 * install JAVA SE JDK/JRE 5 or newer (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 * 64 bit version of OpenFace framework requires more than 4GB RAM. Following options are available for the installation:
-     1. if you are running 4 GB or less RAM in your memory, download and install
+     1. if you are running 4 GB or less RAM in your system, download and install
        * [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
      2. Else, download and install
        * [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
