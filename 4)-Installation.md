@@ -6,9 +6,9 @@ Installation steps are as follows:
 * install JAVA SE JDK/JRE 5 or newer (that can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html))
 * 64 bit version of OpenFace framework requires more than 4GB RAM. Following options are available for the installation:
      1. if you are running 4 GB or less RAM in your memory, download and install
-      * [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
+       * [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
      2. Else, download and install
-      * [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
+       * [32-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x86.rar) or [64-bit MAGiC](https://github.com/ulkursln/MAGiC/releases/download/v1.0/MAGiC_0.1_x64.rar)
 
 
 ## For developers
@@ -26,7 +26,7 @@ Installation steps are as follows:
 * It takes a long time to install .Net Framework.  However, if the installation hangs, make sure that there is no pending critical windows updates, and if there exists a firewall in your system, ensure that it does not block installation.
 * Check whether the system satisfies the requirements of [OpenFace](https://github.com/TadasBaltrusaitis/OpenFace/wiki/Windows-Installation)
 * Check whether the system satisfies the requirements of [Sphinx4](https://drive.google.com/open?id=0B-DfZx3YFEzgVmo2Ty1vWG1CQUU)
- * check whether JAVA_HOME is defined:<br\>
+ * check whether JAVA_HOME is defined:
      1. Right click on the "My Computer" icon
      2. On the menu, click on "Properties"
      3. Click the "Advanced" tab
