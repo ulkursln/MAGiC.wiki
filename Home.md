@@ -46,7 +46,7 @@ Figure-3: Software architecture of the MAGiC application
 
 ## Graphical User Interface
 
-MAGiC is written as a desktop application in C# programming language. As shown in Figure-4, navigation pane is located on the left side and it is separated with working area with a collapsible splitter. There are 4 main modules split across tab pages: Speech Analysis, AOI analysis, Summary and Walkthroughs. 
+MAGiC is written as a desktop application in C# programming language. As shown in Figure-4, navigation pane is located on the left side and it is separated with working area with a collapsible splitter. There are 4 main modules: Speech Analysis, AOI analysis, Summary and Walkthroughs. 
 
 <br/>
 <p align="center">
